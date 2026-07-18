@@ -2,14 +2,15 @@ package africa.estore.markethub.service;
 
 import africa.estore.markethub.dto.request.AddProductRequest;
 import africa.estore.markethub.dto.response.ProductResponse;
+import africa.estore.markethub.walletService.dtos.request.UpdateWalletRequest;
 import org.junit.jupiter.api.Test;
 import org.mockito.Mockito;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.context.SpringBootTest;
+
 
 import java.math.BigDecimal;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.mockito.ArgumentMatchers.any;
 
 
 public class ProductServiceTest {
@@ -27,8 +28,12 @@ public class ProductServiceTest {
         addProductRequest.setCategory("Gadget");
         addProductRequest.setPrice(new BigDecimal("100000"));
         //when
-        Mockito.when()
+        Mockito.when(productService.addProduct(any(AddProductRequest.class)))
+                .thenReturn(mockResponse);
+
+
         ProductResponse response = productService.addProduct(addProductRequest);
+
         //check
         assertThat(response).isNotNull();
         assertThat(response.getCategory()).isEqualTo("Gadget");

@@ -25,5 +25,8 @@ public class Wallet {
     private LocalDateTime createdAt;
     @CreationTimestamp
     private LocalDateTime updatedAt;
+    private String password;
+    private String email;
+
 //    private List<WalletTransaction> walletTransactions;
 }

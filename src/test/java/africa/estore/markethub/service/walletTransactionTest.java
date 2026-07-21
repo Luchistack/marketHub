@@ -40,4 +40,16 @@ public class walletTransactionTest {
         assertThat(response).isNotNull();
         assertThat(response.getMessage()).isEqualTo("Deposit successful");
     }
+    @Test
+    public void testThatDepositFailsWithZeroOrNegativeAmount() {
+        DepositFundsRequest request = new DepositFundsRequest();
+        request.setAccountNumber("0209530714");
+        request.setDeposit(BigDecimal.valueOf(0));
+
+        // Use AssertJ to assert that an IllegalArgumentException is thrown
+        org.assertj.core.api.Assertions.assertThatThrownBy(() -> {
+                    walletTransactionService.deposit(request);
+                }).isInstanceOf(IllegalArgumentException.class)
+                .hasMessage("Deposit amount must be greater than zero");
+    }
 }

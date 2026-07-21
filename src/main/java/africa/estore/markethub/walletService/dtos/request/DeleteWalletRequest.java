@@ -5,5 +5,5 @@ import lombok.Data;
 
 @Data
 public class DeleteWalletRequest {
-    private Wallet walletId;
+    private String walletId;
 }

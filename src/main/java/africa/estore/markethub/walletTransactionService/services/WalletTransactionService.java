@@ -8,12 +8,12 @@ import africa.estore.markethub.walletTransactionService.dtos.request.TransferFun
 import africa.estore.markethub.walletTransactionService.dtos.request.withdrawRequest;
 import africa.estore.markethub.walletTransactionService.dtos.response.CheckBalanceResponse;
 import africa.estore.markethub.walletTransactionService.dtos.response.DepositFundResponse;
-import africa.estore.markethub.walletTransactionService.dtos.response.TranferFundsResponse;
+import africa.estore.markethub.walletTransactionService.dtos.response.TransferFundsResponse;
 import africa.estore.markethub.walletTransactionService.dtos.response.WithdrawResponse;
 
 
 public interface WalletTransactionService {
-    TranferFundsResponse transfer(TransferFundsRequest request);
+    TransferFundsResponse transfer(TransferFundsRequest request);
      DepositFundResponse deposit(DepositFundsRequest request);
     CheckBalanceResponse checkBalance(CheckBalanceRequest request);
     WithdrawResponse withdraw(withdrawRequest request);

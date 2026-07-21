@@ -5,18 +5,41 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5ade66bd-8f30-4794-8ea9-0f4f54759645" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/dto/request/AddProductRequest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/dto/response/ProductResponse.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/model/Product.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/repository/ProductRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/service/ProductService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/service/ProductServiceImpl.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/ProductServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/ProductServiceTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules/markethub.main.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/exceptions/InvalidAccountEntryException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.3.0/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.3.0/fileHashes/fileHashes.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules/markethub.test.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules/markethub.test.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/data/models/Wallet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/data/models/Wallet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/data/repositories/WalletRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/data/repositories/WalletRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/request/DeleteWalletRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/request/DeleteWalletRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/response/DeleteWalletResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/response/DeleteWalletResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/response/LoginWalletResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/dtos/response/LoginWalletResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/exceptions/InvalidWalletRequestException.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/exceptions/InvalidWalletRequestException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/services/WalletServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletService/services/WalletServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/CheckBalanceRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/CheckBalanceRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/TransferFundsRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/TransferFundsRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/withdrawRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/request/withdrawRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/CheckBalanceResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/CheckBalanceResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/DepositFundResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/DepositFundResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/TranferFundsResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/TransferFundsResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/WithdrawResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/dtos/response/WithdrawResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/services/WalletTransactionService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/services/WalletTransactionService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/services/WalletTransactionServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/africa/estore/markethub/walletTransactionService/services/WalletTransactionServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/WalletTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/WalletTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/walletTransactionTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/africa/estore/markethub/service/walletTransactionTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="92" />
   </component>
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
@@ -44,6 +67,7 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="Exception" />
       </list>
     </option>
   </component>
@@ -56,73 +80,73 @@
     &quot;assignee&quot;: &quot;Luchistack&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/femi0911/marketHub.git&quot;,
-    &quot;accountId&quot;: &quot;51bb3615-38b6-44d4-a5e8-e53896d4e538&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:Luchistack/marketHub.git",
+    "accountId": "51bb3615-38b6-44d4-a5e8-e53896d4e538"
   }
-}</component>
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="3.27173329235644E-310" />
-      <entry key="S5" value="2.2237027460481206E-124" />
-      <entry key="S10" value="2.3071404085416813E-62" />
-      <entry key="S30" value="7.435283213151235E-21" />
-      <entry key="S60" value="2.480412108221954E-10" />
-      <entry key="M2" value="5.564946088508238E-5" />
-      <entry key="M5" value="0.13768917856234553" />
-      <entry key="M10" value="2.85064297307343" />
-      <entry key="M15" value="8.84028954420166" />
-      <entry key="M30" value="31.78168050305485" />
-      <entry key="H1" value="71.94603707540816" />
-      <entry key="H2" value="123.37697643666154" />
-      <entry key="H4" value="171.21975893623838" />
-      <entry key="D1" value="243.6856694372313" />
-      <entry key="W1" value="266.4782041232317" />
-    </decayedCancelled>
-    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000002354903" />
-      <entry key="M2" value="1.000061066200664" />
-      <entry key="M5" value="1.130321386853858" />
-      <entry key="M10" value="2.998148039155361" />
-      <entry key="M15" value="6.569775237206536" />
-      <entry key="M30" value="20.912983531456074" />
-      <entry key="H1" value="52.844327630009964" />
-      <entry key="H2" value="102.74550297622453" />
-      <entry key="H4" value="153.5214915666182" />
-      <entry key="D1" value="227.05880748447262" />
-      <entry key="W1" value="246.39367322110314" />
+      <entry key="S2" value="1.0000000914462974" />
+      <entry key="S5" value="1.0015292076098765" />
+      <entry key="S10" value="1.039105104732854" />
+      <entry key="S30" value="1.3427350031626555" />
+      <entry key="S60" value="1.6675961671434227" />
+      <entry key="M2" value="2.5331058633200767" />
+      <entry key="M5" value="9.380285374878076" />
+      <entry key="M10" value="26.135972306722746" />
+      <entry key="M15" value="42.53167344424655" />
+      <entry key="M30" value="84.11075169800898" />
+      <entry key="H1" value="146.07545737315277" />
+      <entry key="H2" value="225.16515876743446" />
+      <entry key="H4" value="302.76787632145744" />
+      <entry key="D1" value="421.012679731645" />
+      <entry key="W1" value="455.3632271382336" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="5.146388662399264E-173" />
+      <entry key="MS500" value="3.485829957602744E-35" />
+      <entry key="S2" value="2.5759594057084744E-9" />
+      <entry key="S5" value="4.75685533873289E-4" />
+      <entry key="S10" value="0.031004441078910656" />
+      <entry key="S30" value="0.6554937640926578" />
+      <entry key="S60" value="1.5685230519510425" />
+      <entry key="M2" value="2.8405752470142973" />
+      <entry key="M5" value="10.570560203238198" />
+      <entry key="M10" value="31.07456541182922" />
+      <entry key="M15" value="51.888229465118016" />
+      <entry key="M30" value="101.97046183917972" />
+      <entry key="H1" value="167.67632572487855" />
+      <entry key="H2" value="247.9545683538426" />
+      <entry key="H4" value="328.3617165053178" />
+      <entry key="D1" value="448.2509546181599" />
+      <entry key="W1" value="479.27987841072036" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.167585061879282E-18" />
-      <entry key="MS500" value="3.6142902783204307E-4" />
-      <entry key="S2" value="0.13788142316373625" />
-      <entry key="S5" value="0.45269146138349653" />
-      <entry key="S10" value="0.6728234994287109" />
-      <entry key="S30" value="0.8762614727503131" />
-      <entry key="S60" value="0.9360883898607587" />
-      <entry key="M2" value="0.9676316870267396" />
-      <entry key="M5" value="1.2533625942318647" />
-      <entry key="M10" value="5.829077961970092" />
-      <entry key="M15" value="15.380008751890722" />
-      <entry key="M30" value="52.64631035746516" />
-      <entry key="H1" value="124.73380241700498" />
-      <entry key="H2" value="226.07148893854574" />
-      <entry key="H4" value="324.70468803328765" />
-      <entry key="D1" value="470.735547673393" />
-      <entry key="W1" value="512.8704765131827" />
+      <entry key="MS100" value="8.2918788416768E-32" />
+      <entry key="MS500" value="6.07757867488509E-7" />
+      <entry key="S2" value="0.027921148390999528" />
+      <entry key="S5" value="0.2403506365232864" />
+      <entry key="S10" value="0.5445591369738747" />
+      <entry key="S30" value="1.6933662941309457" />
+      <entry key="S60" value="3.0097992519022654" />
+      <entry key="M2" value="5.2145525981729985" />
+      <entry key="M5" value="19.818046939823674" />
+      <entry key="M10" value="57.06447678669688" />
+      <entry key="M15" value="94.27056534704052" />
+      <entry key="M30" value="185.94142280225094" />
+      <entry key="H1" value="313.63327298657293" />
+      <entry key="H2" value="473.0279680486567" />
+      <entry key="H4" value="631.066987398277" />
+      <entry key="D1" value="869.2488055761752" />
+      <entry key="W1" value="934.6408035814762" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -143,8 +167,9 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/semicolon/Documents/CLIENT JOBS/marketHub/src/main/java/africa/estore/markethub/walletTransactionService/data",
     "node.js.detected.package.eslint": "true",
@@ -167,17 +192,6 @@
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="africa.estore.markethub.walletService.data.walletEnum" />
     </key>
-  </component>
-  <component name="RunManager">
-    <configuration default="true" type="JetRunConfigurationType">
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <option name="filePath" />
-      <method v="2" />
-    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
